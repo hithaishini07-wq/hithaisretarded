@@ -1,0 +1,70 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fun Fact Generator</title>
+
+<style>
+    body{
+        margin:0;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-direction:column;
+        background:#1a1a1a;
+        color:white;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+    button{
+        padding:15px 30px;
+        font-size:20px;
+        border:none;
+        border-radius:12px;
+        cursor:pointer;
+        background:#4CAF50;
+        color:white;
+        transition:0.3s;
+    }
+
+    button:hover{
+        transform:scale(1.05);
+    }
+
+    #result{
+        display:none;
+        margin-top:30px;
+        text-align:center;
+    }
+
+    img{
+        width:300px;
+        border-radius:15px;
+        margin-top:15px;
+    }
+</style>
+
+</head>
+<body>
+
+<h1>Click here for a fun fact!</h1>
+
+<button onclick="showFact()">Click Me</button>
+
+<div id="result">
+    <h2>You are gay 🌈</h2>
+
+    <!-- Replace this with any image you want -->
+    <img src="https://www.tiktok.com/discover/sheldon-le-cooper-u-dog-niche-meme" alt="Funny Image">
+</div>
+
+<script>
+function showFact(){
+    document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
